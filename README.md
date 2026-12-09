@@ -2,6 +2,7 @@
 
 **Archivo visual y documental del sistema académico DevSpirit: alumnos, pagos, calificaciones y seguimiento académico.**
 
+![Tecnología · C# + .NET 6](https://img.shields.io/badge/Tecnolog%C3%ADa-C%23%20%2B%20.NET%206-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/Academic-System-DevSpirit)
 
 [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
